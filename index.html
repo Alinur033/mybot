@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cinema Chatbot - Chaplin Mega Silk Way</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <div class="chat-header">
+            <h2>🎬 Chaplin Mega Silk Way</h2>
+            <p>Astana, 2nd Floor</p>
+        </div>
+        <div id="chat-box" class="chat-box">
+            <div class="bot-msg">Hello! Welcome to our cinema. Please choose an option below:</div>
+        </div>
+        <div class="controls">
+            <button onclick="handleChoice('1')">📅 Schedule</button>
+            <button onclick="handleChoice('2')">🍿 Menu</button>
+            <button onclick="handleChoice('3')">💳 Prices</button>
+            <button onclick="handleChoice('4')">📍 Location</button>
+            <button onclick="handleChoice('5')">⭐️ Ratings</button>
+            <button onclick="clearChat()" class="clear-btn">Clear History</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

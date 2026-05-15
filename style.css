@@ -1,0 +1,106 @@
+body {
+    background-color: #121212;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.chat-container {
+    width: 380px;
+    background: #1e1e1e;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.7);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #333;
+}
+
+.chat-header {
+    background: #e50914; /* Cinema Red */
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.chat-header h2 { margin: 0; font-size: 1.1rem; text-transform: uppercase; letter-spacing: 1px; }
+.chat-header p { margin: 5px 0 0; font-size: 0.75rem; opacity: 0.9; }
+
+.chat-box {
+    height: 420px;
+    padding: 15px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background: #181818;
+}
+
+/* Custom Scrollbar */
+.chat-box::-webkit-scrollbar { width: 5px; }
+.chat-box::-webkit-scrollbar-thumb { background: #444; border-radius: 10px; }
+
+.bot-msg, .user-msg {
+    padding: 12px 16px;
+    border-radius: 15px;
+    max-width: 80%;
+    font-size: 0.85rem;
+    line-height: 1.5;
+}
+
+.bot-msg {
+    background: #2a2a2a;
+    color: #e0e0e0;
+    align-self: flex-start;
+    border-bottom-left-radius: 2px;
+}
+
+.user-msg {
+    background: #e50914;
+    color: white;
+    align-self: flex-end;
+    border-bottom-right-radius: 2px;
+    font-weight: 500;
+}
+
+.controls {
+    padding: 15px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    background: #1e1e1e;
+    border-top: 1px solid #333;
+}
+
+button {
+    background: #333;
+    border: none;
+    color: #fff;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    background: #e50914;
+    transform: translateY(-2px);
+}
+
+.clear-btn {
+    grid-column: span 2;
+    background: transparent;
+    border: 1px solid #444;
+    margin-top: 5px;
+    color: #888;
+}
+
+.clear-btn:hover {
+    background: #222;
+    border-color: #666;
+    color: #fff;
+}
